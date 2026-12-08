@@ -1,6 +1,4 @@
-Technology-enhanced-learning-environment project:
-
-'Techfix' - Gamified learning platform || UX/UI prototype
+Technology-enhanced-learning-environment project
 
 A gamified learning platform prototype designed in Figma that teaches users about technology through 
 interactive workplace simulations. 
@@ -12,12 +10,6 @@ Features:
 - Psychology informed interaction design
 - Improvements based on feedback 
 
-What I learned:
-- UX design process from design to prototype
-- Applying psychological principles to interaction design
-- Designing for engagement + accessibility
-- Iterative refinement based on user feedback
-  
 https://go.screenpal.com/watch/cO163EnutZP
 
 <img width="1158" height="749" alt="image" src="https://github.com/user-attachments/assets/b7612ec7-8c88-4352-95bd-d9aeb85961da" />
